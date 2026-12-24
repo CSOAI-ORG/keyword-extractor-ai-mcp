@@ -3,7 +3,7 @@
 Extract keywords and key phrases from text using TF-IDF and statistical methods. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, re, math
 from datetime import datetime, timezone
